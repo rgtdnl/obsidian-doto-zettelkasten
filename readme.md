@@ -2,23 +2,6 @@
 
 A deliberately minimal Obsidian vault that implements Bob Doto's system from *A System for Writing* (2024) exactly as he describes it. No plugins, no database views, no category system, no frontmatter taxonomy. Eight folders, nine templates, one keyword index. Obsidian's built-in backlinks and graph view provide everything else.
 
-## The book
-
-**Bob Doto, *A System for Writing: How an Unconventional Approach to Note-Making Can Help You Capture Ideas, Think Wildly, and Write Constantly* (2024).** A writing-first Zettelkasten: fleeting notes capture, reference notes keep one long note per source, main notes carry single ideas under folgezettel alphanumeric IDs, hub notes and the keyword index keep trains of thought findable, and the journal plus per-project creative logs drive actual writing. This vault is that system translated to Obsidian, and nothing else.
-
-- Author's website: https://writing.bobdoto.computer/
-- Get the book: [Amazon](https://www.amazon.com/dp/B0D18J83VB)
-
-The book works through the whole method with examples; the vault gives you the structure, the book gives you the practice.
-
-## Resources: Bob Doto in conversation
-
-Podcast episodes featuring the author after the book's publication:
-
-- **Focused** (Relay FM), Episode 209: "A System for Writing, with Bob Doto" (July 2024) — the book's system, creative workflows, and why the zettelkasten matters. https://podcasts.apple.com/us/podcast/a-system-for-writing-with-bob-doto/id1138055739?i=1000663855899
-- **Aidan's Infinite Play**, Episode 45: "Bob Doto: A System For Writing: Capture Ideas, Think Wildly, Write Constantly" (September 2024) — capturing ideas, thinking wildly, writing without writer's block. https://www.listennotes.com/podcasts/aidans-infinite-play/e45-bob-doto-a-system-for-NF7kE9CPas-/
-- **Exam Study Expert**, Episode 205: "A Hands-On Guide To Zettelkasten Notes: Practical Advice from Expert Bob Doto" (November 2025) — practical, hands-on zettelkasten implementation advice. https://examstudyexpert.com/bob-doto/
-
 ## Why this vault exists
 
 Doto's method is a writing-first zettelkasten: capture fleeting notes, keep reference notes per source, transform what matters into folgezettel-numbered main notes, keep trains of thought findable through hub notes, structure notes, and a keyword index, and drive actual writing through a journal and per-project creative logs.
@@ -73,6 +56,23 @@ When to reconsider: if the slip-box grows past roughly 50 main notes and finding
 2. Read each folder's `00 guide.md` before working in it; the rules are stage-specific (inbox notes are processed weekly, main notes are never archived).
 3. Capture a fleeting note in `00 inbox`. When it turns into an idea, promote it to a main note: name the file as the claim, give it the next folgezettel `id`, link it with context.
 4. Track your trains of thought with hub notes, structure notes, and the keyword index as the slip-box grows.
+
+## The book
+
+**Bob Doto, *A System for Writing: How an Unconventional Approach to Note-Making Can Help You Capture Ideas, Think Wildly, and Write Constantly* (2024).** A writing-first Zettelkasten: fleeting notes capture, reference notes keep one long note per source, main notes carry single ideas under folgezettel alphanumeric IDs, hub notes and the keyword index keep trains of thought findable, and the journal plus per-project creative logs drive actual writing. This vault is that system translated to Obsidian, and nothing else.
+
+- Author's website: https://writing.bobdoto.computer/
+- Get the book: [Amazon](https://www.amazon.com/dp/B0D18J83VB)
+
+The book works through the whole method with examples; the vault gives you the structure, the book gives you the practice.
+
+## Resources: Bob Doto in conversation
+
+Podcast episodes featuring the author after the book's publication:
+
+- **Focused** (Relay FM), Episode 209: "A System for Writing, with Bob Doto" (July 2024) — the book's system, creative workflows, and why the zettelkasten matters. https://podcasts.apple.com/us/podcast/a-system-for-writing-with-bob-doto/id1138055739?i=1000663855899
+- **Aidan's Infinite Play**, Episode 45: "Bob Doto: A System For Writing: Capture Ideas, Think Wildly, Write Constantly" (September 2024) — capturing ideas, thinking wildly, writing without writer's block. https://www.listennotes.com/podcasts/aidans-infinite-play/e45-bob-doto-a-system-for-NF7kE9CPas-/
+- **Exam Study Expert**, Episode 205: "A Hands-On Guide To Zettelkasten Notes: Practical Advice from Expert Bob Doto" (November 2025) — practical, hands-on zettelkasten implementation advice. https://examstudyexpert.com/bob-doto/
 
 ## Credits
 
