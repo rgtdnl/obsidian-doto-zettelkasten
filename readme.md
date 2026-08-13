@@ -2,6 +2,15 @@
 
 A deliberately minimal Obsidian vault that implements Bob Doto's system from *A System for Writing* (2024) exactly as he describes it. No plugins, no database views, no category system, no frontmatter taxonomy. Eight folders, nine templates, one keyword index. Obsidian's built-in backlinks and graph view provide everything else.
 
+## The book
+
+**Bob Doto, *A System for Writing: How an Unconventional Approach to Note-Making Can Help You Capture Ideas, Think Wildly, and Write Constantly* (2024).** A writing-first Zettelkasten: fleeting notes capture, reference notes keep one long note per source, main notes carry single ideas under folgezettel alphanumeric IDs, hub notes and the keyword index keep trains of thought findable, and the journal plus per-project creative logs drive actual writing. This vault is that system translated to Obsidian, and nothing else.
+
+- Author's website: https://writing.bobdoto.computer/
+- Get the book: [Amazon](https://www.amazon.com/dp/B0D18J83VB)
+
+The book works through the whole method with examples; the vault gives you the structure, the book gives you the practice.
+
 ## Why this vault exists
 
 Doto's method is a writing-first zettelkasten: capture fleeting notes, keep reference notes per source, transform what matters into folgezettel-numbered main notes, keep trains of thought findable through hub notes, structure notes, and a keyword index, and drive actual writing through a journal and per-project creative logs.
@@ -59,4 +68,4 @@ When to reconsider: if the slip-box grows past roughly 50 main notes and finding
 
 ## Credits
 
-Method: Bob Doto, *A System for Writing* (2024). This stock vault is the deliberate opposite of the Kepano-layered Doto vault (obsidian-doto-kepano-zettelkasten-vault); both are published under CC BY 4.0.
+Method: Bob Doto, *A System for Writing* (2024) (CC BY 4.0). This stock vault is the deliberate opposite of the Kepano-layered Doto vault (https://github.com/rgtdnl/obsidian-doto-kepano-zettelkasten-vault).
